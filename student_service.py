@@ -70,3 +70,5 @@ if __name__ == "__main__":
 
     delete_student(student_list, "李四")
     print(student_list)
+
+#version2
