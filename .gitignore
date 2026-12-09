@@ -1,0 +1,6 @@
+.venv/	#忽略虚拟环境
+__pycache__/	#忽略 Python 字节码缓存目录
+.pytest_cache/	#忽略 pytest 缓存
+*.pyc	#忽略 Python 编译文件
+app.log	#忽略运行日志
+.env	#忽略环境变量文件
